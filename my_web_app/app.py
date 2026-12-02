@@ -70,7 +70,7 @@ with st.form("input_form", clear_on_submit=True):
 
     user_topping = st.selectbox(
         "加料",
-        ["無", "珍珠", "椰果", "芋圓", "波霸", "仙草凍"]
+        ["無", "波波", "椰果", "雙Q果", "波霸", "紅萱粉粿(限冷飲)","綠茶凍","開心果脆脆","芝芝","金絨芝芝","開心果芝芝"]
     )
 
     user_note = st.text_input("備註")
